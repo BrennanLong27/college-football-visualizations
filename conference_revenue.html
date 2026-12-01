@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}}, "data": {"name": "data-f1b1d3936e6f9edeb4f33e772daeb8b6"}, "mark": {"type": "line", "point": true, "strokeWidth": 3}, "encoding": {"color": {"field": "conference", "scale": {"domain": ["SEC", "Big Ten", "Big 12"], "range": ["#C8102E", "#0088CE", "#6B6B6B"]}, "title": "Conference", "type": "nominal"}, "x": {"axis": {"labelAngle": 0}, "field": "Year", "title": null, "type": "ordinal"}, "y": {"axis": {"grid": true, "gridOpacity": 0.3}, "field": "revenue_m", "title": "Median athletics revenue ($M)", "type": "quantitative"}}, "height": 380, "title": {"text": "SEC vs Big Ten vs Big 12", "anchor": "start", "fontSize": 18, "subtitle": "Median revenue per year"}, "width": 650, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-f1b1d3936e6f9edeb4f33e772daeb8b6": [{"conference": "Big 12", "Year": 2005, "Total Revenues": 2029113879.5, "revenue_m": 2029.1138795}, {"conference": "Big 12", "Year": 2006, "Total Revenues": 2407912989.0, "revenue_m": 2407.912989}, {"conference": "Big 12", "Year": 2007, "Total Revenues": 2439952169.5, "revenue_m": 2439.9521695}, {"conference": "Big 12", "Year": 2008, "Total Revenues": 2726723201.5, "revenue_m": 2726.7232015}, {"conference": "Big 12", "Year": 2009, "Total Revenues": 2759698757.5, "revenue_m": 2759.6987575}, {"conference": "Big 12", "Year": 2010, "Total Revenues": 3058699642.5, "revenue_m": 3058.6996425}, {"conference": "Big 12", "Year": 2011, "Total Revenues": 3201116012.5, "revenue_m": 3201.1160125}, {"conference": "Big 12", "Year": 2012, "Total Revenues": 3324322620.5, "revenue_m": 3324.3226205}, {"conference": "Big 12", "Year": 2013, "Total Revenues": 3543486824.0, "revenue_m": 3543.486824}, {"conference": "Big 12", "Year": 2014, "Total Revenues": 3811230027.0, "revenue_m": 3811.230027}, {"conference": "Big 12", "Year": 2015, "Total Revenues": 4069472905.0, "revenue_m": 4069.472905}, {"conference": "Big 12", "Year": 2016, "Total Revenues": 4312695664.5, "revenue_m": 4312.6956645}, {"conference": "Big 12", "Year": 2017, "Total Revenues": 4662294468.5, "revenue_m": 4662.2944685}, {"conference": "Big 12", "Year": 2018, "Total Revenues": 4893305931.5, "revenue_m": 4893.3059315}, {"conference": "Big 12", "Year": 2019, "Total Revenues": 5037217755.5, "revenue_m": 5037.2177555}, {"conference": "Big 12", "Year": 2020, "Total Revenues": 5022383962.0, "revenue_m": 5022.383962}, {"conference": "Big 12", "Year": 2021, "Total Revenues": 4041724093.5, "revenue_m": 4041.7240935}, {"conference": "Big 12", "Year": 2022, "Total Revenues": 5598375647.0, "revenue_m": 5598.375647}, {"conference": "Big 12", "Year": 2023, "Total Revenues": 6102202717.5, "revenue_m": 6102.2027175}, {"conference": "Big 12", "Year": 2024, "Total Revenues": 6674800107.5, "revenue_m": 6674.8001075}, {"conference": "Big 12", "Year": 2025, "Total Revenues": 7374755321.5, "revenue_m": 7374.7553215}, {"conference": "Big Ten", "Year": 2005, "Total Revenues": 2051588521.0, "revenue_m": 2051.588521}, {"conference": "Big Ten", "Year": 2006, "Total Revenues": 2302354818.5, "revenue_m": 2302.3548185}, {"conference": "Big Ten", "Year": 2007, "Total Revenues": 2432888098.0, "revenue_m": 2432.888098}, {"conference": "Big Ten", "Year": 2008, "Total Revenues": 2694337602.5, "revenue_m": 2694.3376025}, {"conference": "Big Ten", "Year": 2009, "Total Revenues": 2735218574.5, "revenue_m": 2735.2185745}, {"conference": "Big Ten", "Year": 2010, "Total Revenues": 3079563466.0, "revenue_m": 3079.563466}, {"conference": "Big Ten", "Year": 2011, "Total Revenues": 3227413991.5, "revenue_m": 3227.4139915}, {"conference": "Big Ten", "Year": 2012, "Total Revenues": 3469128876.0, "revenue_m": 3469.128876}, {"conference": "Big Ten", "Year": 2013, "Total Revenues": 3741684460.5, "revenue_m": 3741.6844605}, {"conference": "Big Ten", "Year": 2014, "Total Revenues": 4009196185.5, "revenue_m": 4009.1961855}, {"conference": "Big Ten", "Year": 2015, "Total Revenues": 4361366377.0, "revenue_m": 4361.366377}, {"conference": "Big Ten", "Year": 2016, "Total Revenues": 4634064314.5, "revenue_m": 4634.0643145}, {"conference": "Big Ten", "Year": 2017, "Total Revenues": 5015504955.0, "revenue_m": 5015.504955}, {"conference": "Big Ten", "Year": 2018, "Total Revenues": 5319059177.5, "revenue_m": 5319.0591775}, {"conference": "Big Ten", "Year": 2019, "Total Revenues": 5472213885.5, "revenue_m": 5472.2138855}, {"conference": "Big Ten", "Year": 2020, "Total Revenues": 5472570629.0, "revenue_m": 5472.570629}, {"conference": "Big Ten", "Year": 2021, "Total Revenues": 4245937990.0, "revenue_m": 4245.93799}, {"conference": "Big Ten", "Year": 2022, "Total Revenues": 6085761584.0, "revenue_m": 6085.761584}, {"conference": "Big Ten", "Year": 2023, "Total Revenues": 6638767922.0, "revenue_m": 6638.767922}, {"conference": "Big Ten", "Year": 2024, "Total Revenues": 7077457298.0, "revenue_m": 7077.457298}, {"conference": "Big Ten", "Year": 2025, "Total Revenues": 8067000081.5, "revenue_m": 8067.0000815}, {"conference": "SEC", "Year": 2005, "Total Revenues": 2042223190.5, "revenue_m": 2042.2231905}, {"conference": "SEC", "Year": 2006, "Total Revenues": 2321454788.0, "revenue_m": 2321.454788}, {"conference": "SEC", "Year": 2007, "Total Revenues": 2491210341.0, "revenue_m": 2491.210341}, {"conference": "SEC", "Year": 2008, "Total Revenues": 2759716729.0, "revenue_m": 2759.716729}, {"conference": "SEC", "Year": 2009, "Total Revenues": 2800405860.5, "revenue_m": 2800.4058605}, {"conference": "SEC", "Year": 2010, "Total Revenues": 3123789476.5, "revenue_m": 3123.7894765}, {"conference": "SEC", "Year": 2011, "Total Revenues": 3270290877.5, "revenue_m": 3270.2908775}, {"conference": "SEC", "Year": 2012, "Total Revenues": 3461507138.0, "revenue_m": 3461.507138}, {"conference": "SEC", "Year": 2013, "Total Revenues": 3812139794.5, "revenue_m": 3812.1397945}, {"conference": "SEC", "Year": 2014, "Total Revenues": 4095455908.5, "revenue_m": 4095.4559085}, {"conference": "SEC", "Year": 2015, "Total Revenues": 4452487277.5, "revenue_m": 4452.4872775}, {"conference": "SEC", "Year": 2016, "Total Revenues": 4743162253.0, "revenue_m": 4743.162253}, {"conference": "SEC", "Year": 2017, "Total Revenues": 5122935683.5, "revenue_m": 5122.9356835}, {"conference": "SEC", "Year": 2018, "Total Revenues": 5360146175.0, "revenue_m": 5360.146175}, {"conference": "SEC", "Year": 2019, "Total Revenues": 5503227723.0, "revenue_m": 5503.227723}, {"conference": "SEC", "Year": 2020, "Total Revenues": 5513901583.0, "revenue_m": 5513.901583}, {"conference": "SEC", "Year": 2021, "Total Revenues": 4548247372.0, "revenue_m": 4548.247372}, {"conference": "SEC", "Year": 2022, "Total Revenues": 6149422756.0, "revenue_m": 6149.422756}, {"conference": "SEC", "Year": 2023, "Total Revenues": 6695425632.5, "revenue_m": 6695.4256325}, {"conference": "SEC", "Year": 2024, "Total Revenues": 7193307292.0, "revenue_m": 7193.307292}, {"conference": "SEC", "Year": 2025, "Total Revenues": 8187830367.0, "revenue_m": 8187.830367}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
